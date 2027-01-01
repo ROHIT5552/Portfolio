@@ -15,7 +15,7 @@ export const siteConfig = {
     linkedin: "https://www.linkedin.com/in/rohit-hiwrale-930631232",
   },
   resumeUrl: "/resume.pdf",
-  profileImage: "/profile.png",
+  profileImage: "/profile.jpg",
 } as const;
 
 export const navLinks = [
