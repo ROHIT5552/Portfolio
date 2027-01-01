@@ -16,7 +16,7 @@ export function Navbar() {
   const [activeSection, setActiveSection] = useState("");
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 20);
+    const onScroll = () => setScrolled(window.scrollY > 8);
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
@@ -62,9 +62,9 @@ export function Navbar() {
       >
         <nav
           className={cn(
-            "container-wide mx-auto flex items-center justify-between px-4 transition-all duration-500 sm:px-6 lg:px-10",
+            "container-wide mx-auto flex items-center justify-between px-4 transition-all duration-300 sm:px-6 lg:px-10",
             scrolled &&
-              "glass-strong max-w-[calc(100%-1.5rem)] rounded-2xl py-2.5 shadow-lg shadow-black/5 sm:max-w-[calc(100%-2.5rem)] xl:max-w-7xl"
+              "max-w-[calc(100%-1.5rem)] rounded-2xl border border-border/80 bg-background/92 py-2.5 shadow-lg shadow-black/15 backdrop-blur-xl sm:max-w-[calc(100%-2.5rem)] xl:max-w-7xl dark:bg-[#0d1528]/92"
           )}
           aria-label="Main navigation"
         >
