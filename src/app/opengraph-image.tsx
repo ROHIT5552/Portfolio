@@ -58,7 +58,7 @@ export default function OpenGraphImage() {
                 color: "#93c5fd",
               }}
             >
-              rohithiwrale.dev
+              rohithiwrale.in
             </div>
           </div>
 

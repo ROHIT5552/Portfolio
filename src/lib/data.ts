@@ -9,7 +9,7 @@ export const siteConfig = {
   phone: "+91 8983561071",
   location: "Chhatrapati Sambhajinagar, Maharashtra, India",
   availability: "Available immediately · Open to Pune & remote roles",
-  url: "https://rohithiwrale.dev",
+  url: "https://rohithiwrale.in",
   social: {
     github: "https://github.com/ROHIT5552",
     linkedin: "https://www.linkedin.com/in/rohit-hiwrale-930631232",
