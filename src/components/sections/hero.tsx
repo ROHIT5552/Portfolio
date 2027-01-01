@@ -10,7 +10,8 @@ import { Button } from "@/components/ui/button";
 import { MagneticButton } from "@/components/effects/magnetic-button";
 import { ScrollReveal } from "@/components/effects/scroll-reveal";
 import { LetterReveal } from "@/components/effects/letter-reveal";
-import { HeroShowcase } from "@/components/effects/hero-showcase";
+import { HeroBackdrop } from "@/components/effects/hero-backdrop";
+import { HeroWorkDeck } from "@/components/effects/hero-work-deck";
 import { SpotlightCard } from "@/components/effects/spotlight-card";
 import { AnimatedCounter } from "@/components/effects/animated-counter";
 
@@ -18,9 +19,10 @@ export function Hero() {
   const nameStaggerEnd = siteConfig.name.length * 0.045 + 0.2;
 
   return (
-    <section className="section-padding relative flex min-h-[100dvh] flex-col justify-center pt-24 pb-12 sm:pt-28 lg:pt-32">
+    <section className="section-padding relative flex min-h-[100dvh] flex-col justify-center overflow-hidden pt-24 pb-12 sm:pt-28 lg:pt-32">
+      <HeroBackdrop />
       <div className="container-wide relative">
-        <div className="grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-8">
+        <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
           <div className="min-w-0">
             <motion.div
               className="mb-6 flex flex-wrap items-center gap-2.5 sm:mb-8 sm:gap-3"
@@ -141,7 +143,7 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
           >
-            <HeroShowcase />
+            <HeroWorkDeck />
           </motion.div>
         </div>
 
