@@ -137,6 +137,18 @@ export function JsonLd() {
             "@type": "ListItem",
             position: 5,
             item: {
+              "@type": "SoftwareApplication",
+              name: "AgentCallback",
+              applicationCategory: "BusinessApplication",
+              operatingSystem: "Web",
+              description:
+                "AI-powered voice automation platform for managing customer callbacks using Next.js, Node.js, Supabase, Twilio, and Docker.",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 6,
+            item: {
               "@type": "WebSite",
               name: "Technic Rubber Roller",
               url: "https://technicrubberroller.vercel.app",

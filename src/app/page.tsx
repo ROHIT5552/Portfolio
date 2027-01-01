@@ -1,5 +1,6 @@
 import { Hero } from "@/components/sections/hero";
 import { About } from "@/components/sections/about";
+import { RecruiterValue } from "@/components/sections/recruiter-value";
 import { Skills } from "@/components/sections/skills";
 import { SwabhimanSpotlight } from "@/components/sections/swabhiman-spotlight";
 import { NewraShowcase } from "@/components/sections/newra-showcase";
@@ -13,6 +14,7 @@ export default function Home() {
     <>
       <Hero />
       <About />
+      <RecruiterValue />
       <Skills />
       <SwabhimanSpotlight />
       <NewraShowcase />

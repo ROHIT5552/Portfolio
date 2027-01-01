@@ -22,7 +22,7 @@ export function Hero() {
     <section className="section-padding relative flex min-h-[100dvh] flex-col justify-center overflow-hidden pt-24 pb-12 sm:pt-28 lg:pt-32">
       <HeroBackdrop />
       <div className="container-wide relative">
-        <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
+        <div className="grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12">
           <div className="min-w-0">
             <motion.div
               className="mb-6 flex flex-wrap items-center gap-2.5 sm:mb-8 sm:gap-3"

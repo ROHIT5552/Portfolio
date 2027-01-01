@@ -581,6 +581,7 @@ export const projects: ProjectItem[] = [
     title: "AgentCallback",
     subtitle: "AI-Powered Voice Automation Platform",
     role: "Full Stack Developer",
+    status: "AI Platform",
     category: "ai",
     description:
       "AI-powered voice automation platform for managing customer callbacks and automated communication workflows — combining Next.js, Node.js/Express, Supabase, Twilio voice APIs, and Docker containerization.",
@@ -591,8 +592,8 @@ export const projects: ProjectItem[] = [
     ],
     tags: ["Next.js", "React.js", "Node.js", "Express.js", "Supabase", "Twilio", "Docker"],
     year: "2025",
-    featured: false,
-    gradient: "from-violet-500/20 via-fuchsia-500/10 to-cyan-500/20",
+    featured: true,
+    gradient: "from-violet-500/22 via-indigo-500/10 to-blue-500/18",
   },
   {
     id: "student-info",

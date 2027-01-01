@@ -1,13 +1,51 @@
 "use client";
 
-import Image from "next/image";
-import { MapPin, Download, Award } from "lucide-react";
+import {
+  Award,
+  Cloud,
+  Download,
+  Gauge,
+  Layers,
+  MapPin,
+  Rocket,
+} from "lucide-react";
 import { awards, siteConfig } from "@/lib/data";
 import { SectionHeader } from "@/components/effects/section-header";
 import { ScrollReveal } from "@/components/effects/scroll-reveal";
 import { SpotlightCard } from "@/components/effects/spotlight-card";
 import { Button } from "@/components/ui/button";
 import { MagneticButton } from "@/components/effects/magnetic-button";
+
+const pillars = [
+  {
+    icon: Layers,
+    metric: "6+ Apps",
+    title: "Enterprise Full Stack",
+    description:
+      "End-to-end delivery across React, Next.js, TypeScript, Node.js, NestJS, Prisma & PostgreSQL.",
+  },
+  {
+    icon: Gauge,
+    metric: "~30% Faster",
+    title: "Performance & SEO",
+    description:
+      "Lazy loading, code splitting, bundle optimization, SSG, structured data & Core Web Vitals.",
+  },
+  {
+    icon: Rocket,
+    metric: "Founder",
+    title: "0-to-1 Product Builder",
+    description:
+      "Founded and shipped SWABHIMAN across web, PWA & Capacitor Android with zero commission.",
+  },
+  {
+    icon: Cloud,
+    metric: "3+ Clouds",
+    title: "Docker, Redis & CI/CD",
+    description:
+      "Production deployments on Vercel, Render, Neon PostgreSQL, AWS (EC2/S3/IAM) & Cloudflare Workers.",
+  },
+] as const;
 
 export function About() {
   return (
@@ -21,24 +59,34 @@ export function About() {
           />
         </ScrollReveal>
 
-        <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+        <div className="grid items-start gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
           <ScrollReveal direction="left">
-            <div className="relative mx-auto max-w-sm lg:max-w-none">
-              <SpotlightCard
-                tilt
-                className="glass glow-sm relative aspect-[4/5] overflow-hidden rounded-3xl"
-              >
-                <Image
-                  src={siteConfig.profileImage}
-                  alt={`${siteConfig.name} — professional headshot`}
-                  fill
-                  className="object-cover object-top"
-                  sizes="(max-width: 640px) 92vw, (max-width: 1024px) 384px, 42vw"
-                  priority
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-background/45 via-transparent to-transparent" />
-              </SpotlightCard>
-              <div className="absolute -right-3 -bottom-3 -z-10 h-full w-full rounded-3xl bg-gradient-to-br from-accent/20 to-secondary/10 sm:-right-4 sm:-bottom-4" />
+            <div className="grid gap-4 sm:grid-cols-2">
+              {pillars.map((pillar) => {
+                const Icon = pillar.icon;
+                return (
+                  <SpotlightCard
+                    key={pillar.title}
+                    tilt
+                    className="glass group h-full rounded-3xl border border-border/80 p-5 transition-all duration-300 hover:border-accent/40 hover:glow-sm sm:p-6"
+                  >
+                    <div className="mb-4 flex items-center justify-between gap-2">
+                      <span className="flex size-10 items-center justify-center rounded-xl bg-accent/10 text-accent transition-colors group-hover:bg-accent/20">
+                        <Icon className="size-5" />
+                      </span>
+                      <span className="font-mono text-xs font-semibold text-accent">
+                        {pillar.metric}
+                      </span>
+                    </div>
+                    <h3 className="font-display text-lg font-semibold tracking-tight text-foreground">
+                      {pillar.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                      {pillar.description}
+                    </p>
+                  </SpotlightCard>
+                );
+              })}
             </div>
           </ScrollReveal>
 
@@ -59,8 +107,8 @@ export function About() {
                 powering 500+ workflows.
               </p>
               <p className="text-base leading-relaxed text-muted-foreground sm:text-lg">
-                Most recently, I contributed across the renewable-energy platform
-                suite at{" "}
+                Most recently, I contributed across 4 core areas of the
+                renewable-energy platform suite at{" "}
                 <span className="font-medium text-foreground">NewRa Grids</span>{" "}
                 (NewRa Lens, Atlas 2.1, IPP Comparator, ResourceLab &amp; GEP CRM).
                 I am also the{" "}
