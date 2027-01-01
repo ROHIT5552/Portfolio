@@ -130,11 +130,16 @@ export function Navbar() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="glass-strong fixed inset-0 z-[60] overflow-y-auto lg:hidden"
+            className="fixed inset-0 z-[80] overflow-y-auto bg-background/98 backdrop-blur-2xl lg:hidden dark:bg-[#0b1120]/98"
           >
             <div className="flex min-h-full flex-col p-5 sm:p-6">
               <div className="flex items-center justify-between">
-                <span className="text-lg font-semibold">{siteConfig.name}</span>
+                <span className="flex items-center gap-2 text-base font-semibold tracking-tight sm:text-lg">
+                  <span className="flex size-8 items-center justify-center rounded-lg bg-foreground text-sm text-background">
+                    {siteConfig.name.charAt(0)}
+                  </span>
+                  <span>{siteConfig.name}</span>
+                </span>
                 <Button
                   variant="ghost"
                   size="icon"

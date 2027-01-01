@@ -72,7 +72,7 @@ export function Contact() {
                       <p className="text-xs text-muted-foreground">Email</p>
                       <a
                         href={`mailto:${siteConfig.email}`}
-                        className="block truncate text-sm font-medium transition-colors hover:text-accent sm:text-base"
+                        className="block text-[13px] font-medium break-all transition-colors hover:text-accent sm:text-sm xl:text-[15px] xl:break-normal"
                       >
                         {siteConfig.email}
                       </a>

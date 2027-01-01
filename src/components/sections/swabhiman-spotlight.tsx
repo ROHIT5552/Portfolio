@@ -158,15 +158,15 @@ export function SwabhimanSpotlight() {
                 </p>
 
                 {/* Metrics Strip */}
-                <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+                <div className="grid grid-cols-2 gap-3 xl:grid-cols-4">
                   {swabhimanData.highlights.map((item) => (
                     <motion.div
                       key={item.label}
                       whileHover={{ y: -3 }}
                       transition={{ type: "spring", stiffness: 320, damping: 22 }}
-                      className="rounded-2xl border border-amber-500/20 bg-amber-500/5 px-4 py-3.5"
+                      className="min-w-0 rounded-2xl border border-amber-500/20 bg-amber-500/5 px-3.5 py-3 sm:px-4 sm:py-3.5"
                     >
-                      <p className="font-display text-xl font-semibold text-gradient-swabhiman sm:text-2xl">
+                      <p className="font-display text-lg font-semibold whitespace-nowrap text-gradient-swabhiman sm:text-xl xl:text-[1.35rem]">
                         {item.value}
                       </p>
                       <p className="mt-0.5 text-xs text-muted-foreground">

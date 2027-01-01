@@ -33,11 +33,11 @@ export function Certifications() {
                   </div>
 
                   <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-start justify-between gap-3">
-                      <h3 className="font-display text-2xl tracking-tight text-foreground">
+                    <div className="flex flex-col-reverse items-start justify-between gap-2 sm:flex-row sm:gap-3">
+                      <h3 className="font-display text-xl tracking-tight text-foreground sm:text-2xl">
                         {cert.title}
                       </h3>
-                      <span className="rounded-full bg-muted px-3 py-1 text-xs font-medium text-muted-foreground">
+                      <span className="shrink-0 whitespace-nowrap rounded-full bg-muted px-3 py-1 text-xs font-medium text-muted-foreground">
                         {cert.year}
                       </span>
                     </div>

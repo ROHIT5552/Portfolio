@@ -187,7 +187,7 @@ export function NewraShowcase() {
                     transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
                     className="space-y-6"
                   >
-                    <div className="flex items-start gap-4">
+                    <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:gap-4">
                       <div className="relative size-12 shrink-0 overflow-hidden rounded-xl border border-border bg-white/95 p-1.5 shadow-sm">
                         <Image
                           src={newraShowcase.mark}
@@ -198,8 +198,8 @@ export function NewraShowcase() {
                         />
                       </div>
                       <div className="min-w-0 flex-1">
-                        <Badge variant="accent" className="mb-2 gap-1">
-                          <Zap className="size-3" />
+                        <Badge variant="accent" className="mb-2 gap-1 whitespace-nowrap text-[11px]">
+                          <Zap className="size-3 shrink-0" />
                           {activeWork.category}
                         </Badge>
                         <h3 className="font-display text-2xl tracking-tight text-foreground sm:text-3xl">

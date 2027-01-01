@@ -169,9 +169,9 @@ export const swabhimanData = {
   ],
   highlights: [
     { label: "Commission", value: "0%" },
-    { label: "Languages", value: "3 (MR/HI/EN)" },
+    { label: "MR · HI · EN", value: "3 Langs" },
     { label: "Android SDK", value: "API 36" },
-    { label: "Trades", value: "6+ Local" },
+    { label: "Local Trades", value: "6+" },
   ],
   screens: [
     {
